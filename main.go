@@ -82,7 +82,7 @@ func main() {
 
 	// 設定ファイル読み込み
 	cfg := preferences.New(PROJECTNAME)
-	if fn, err := cfg.CheckConfigFile(); err != nil {
+	if _, err := cfg.CheckConfigFile(); err != nil {
 		fmt.Println(err)
 		os.Exit(1)
 	}
